@@ -1,5 +1,6 @@
 ## Commands
 All commands start with `/eco`, from there, everything else is a subcommand.    
+Aliases for command are `/money` and `/economy`    
 Some commands by default are given to the player, the request will require permission.   
 
 ### `/eco balance`
